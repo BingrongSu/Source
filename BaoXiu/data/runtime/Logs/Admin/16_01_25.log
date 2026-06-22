@@ -1,0 +1,488 @@
+[ 2016-01-25T09:25:31+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=public&a=dologin
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000568s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001173s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002242s ]
+
+[ 2016-01-25T09:25:35+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=public&a=dologin
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000568s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001239s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002299s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0736s ]
+SQL: SELECT * FROM `sp_users` WHERE `user_login` = 'admin' LIMIT 1   [ RunTime:0.0039s ]
+SQL: SHOW COLUMNS FROM `sp_role_user` [ RunTime:0.0088s ]
+SQL: SELECT `role_id` FROM sp_role_user a INNER JOIN sp_role as b on a.role_id =b.id  WHERE `user_id` = '1' AND `status` = 1  [ RunTime:0.0059s ]
+SQL: UPDATE `sp_users` SET `user_login`='admin',`user_pass`='c535018ee94621232f297a57a5a743894a0e4a801fc389af',`user_nicename`='admin',`user_email`='rockstore@163.com',`user_url`='',`avatar`=NULL,`sex`='0',`birthday`=NULL,`signature`=NULL,`last_login_ip`='0.0.0.0',`last_login_time`='2016-01-25 09:25:35',`create_time`='2015-12-29 04:44:22',`user_activation_key`='',`user_status`='1',`score`='0',`user_type`='1' WHERE `id` = '1' [ RunTime:0.0072s ]
+
+[ 2016-01-25T09:25:36+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000835s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001442s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.003076s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0108s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0108s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0025s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0011s ]
+
+[ 2016-01-25T09:31:47+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001437s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001971s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.004843s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0045s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0051s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0009s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0010s ]
+
+[ 2016-01-25T09:33:03+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001811s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.002558s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.008542s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0069s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0024s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0005s ]
+
+[ 2016-01-25T09:35:26+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001541s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.002831s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005261s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0038s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0024s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0006s ]
+
+[ 2016-01-25T09:39:18+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000892s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.002956s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.004621s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0048s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0041s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0008s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0037s ]
+
+[ 2016-01-25T09:50:43+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.002217s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.003626s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.006867s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0029s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0059s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0006s ]
+
+[ 2016-01-25T09:51:01+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000597s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001143s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002204s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0026s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0022s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0005s ]
+
+[ 2016-01-25T09:51:37+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001142s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004580s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.006540s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0047s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0059s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0015s ]
+
+[ 2016-01-25T09:58:19+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001768s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004838s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.007620s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0027s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0027s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0008s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0006s ]
+
+[ 2016-01-25T10:29:48+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001263s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.003446s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005827s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0083s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0041s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0012s ]
+
+[ 2016-01-25T10:30:32+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=public&a=dologin
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000623s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001474s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002568s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0033s ]
+SQL: SELECT * FROM `sp_users` WHERE `user_login` = 'admin' LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `sp_role_user` [ RunTime:0.0023s ]
+SQL: SELECT `role_id` FROM sp_role_user a INNER JOIN sp_role as b on a.role_id =b.id  WHERE `user_id` = '1' AND `status` = 1  [ RunTime:0.0004s ]
+SQL: UPDATE `sp_users` SET `user_login`='admin',`user_pass`='c535018ee94621232f297a57a5a743894a0e4a801fc389af',`user_nicename`='admin',`user_email`='rockstore@163.com',`user_url`='',`avatar`=NULL,`sex`='0',`birthday`=NULL,`signature`=NULL,`last_login_ip`='0.0.0.0',`last_login_time`='2016-01-25 10:30:32',`create_time`='2015-12-29 04:44:22',`user_activation_key`='',`user_status`='1',`score`='0',`user_type`='1' WHERE `id` = '1' [ RunTime:0.0004s ]
+
+[ 2016-01-25T10:30:32+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000598s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001767s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002909s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0026s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0023s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0006s ]
+
+[ 2016-01-25T10:31:57+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000662s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001469s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002678s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0026s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0034s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0007s ]
+
+[ 2016-01-25T10:49:46+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=public&a=dologin
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000598s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001329s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002517s ]
+
+[ 2016-01-25T10:49:51+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=public&a=dologin
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000568s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001234s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002342s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0038s ]
+SQL: SELECT * FROM `sp_users` WHERE `user_login` = 'admin' LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `sp_role_user` [ RunTime:0.0031s ]
+SQL: SELECT `role_id` FROM sp_role_user a INNER JOIN sp_role as b on a.role_id =b.id  WHERE `user_id` = '1' AND `status` = 1  [ RunTime:0.0004s ]
+SQL: UPDATE `sp_users` SET `user_login`='admin',`user_pass`='c535018ee94621232f297a57a5a743894a0e4a801fc389af',`user_nicename`='admin',`user_email`='rockstore@163.com',`user_url`='',`avatar`=NULL,`sex`='0',`birthday`=NULL,`signature`=NULL,`last_login_ip`='0.0.0.0',`last_login_time`='2016-01-25 10:49:51',`create_time`='2015-12-29 04:44:22',`user_activation_key`='',`user_status`='1',`score`='0',`user_type`='1' WHERE `id` = '1' [ RunTime:0.0004s ]
+
+[ 2016-01-25T10:49:51+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001720s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.006952s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.009807s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0096s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0048s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0010s ]
+
+[ 2016-01-25T11:01:31+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000976s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.002756s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.004683s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0058s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0082s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0009s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0012s ]
+
+[ 2016-01-25T11:03:41+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001145s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.002299s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.004336s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0059s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0054s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0009s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0033s ]
+
+[ 2016-01-25T11:08:53+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Menu&a=index&menuid=100
+NOTIC: D方法实例化没找到模型类Common\Model\AuthRuleModel
+
+[ 2016-01-25T11:08:59+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Menu&a=add&parentid=162&menuid=100
+NOTIC: D方法实例化没找到模型类Common\Model\AuthRuleModel
+
+[ 2016-01-25T11:09:01+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Menu&a=add_post
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001185s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.002542s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.004769s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0056s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SHOW COLUMNS FROM `sp_menu` [ RunTime:0.0050s ]
+NOTIC: D方法实例化没找到模型类Common\Model\AuthRuleModel
+SQL: SHOW COLUMNS FROM `sp_auth_rule` [ RunTime:0.0051s ]
+
+[ 2016-01-25T11:09:06+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=menu&a=index
+NOTIC: D方法实例化没找到模型类Common\Model\AuthRuleModel
+
+[ 2016-01-25T11:09:09+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Menu&a=edit&id=162
+NOTIC: D方法实例化没找到模型类Common\Model\AuthRuleModel
+
+[ 2016-01-25T11:09:12+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Menu&a=edit_post
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001804s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.005843s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.009283s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0077s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0013s ]
+SQL: SHOW COLUMNS FROM `sp_menu` [ RunTime:0.0083s ]
+NOTIC: D方法实例化没找到模型类Common\Model\AuthRuleModel
+SQL: SHOW COLUMNS FROM `sp_auth_rule` [ RunTime:0.0059s ]
+SQL: SELECT `id` FROM `sp_menu` WHERE `app` = 'Admin' AND `model` = 'Im' AND `action` = 'index' LIMIT 1   [ RunTime:0.0012s ]
+SQL: UPDATE `sp_menu` SET `parentid`='0',`name`='协助',`app`='Admin',`model`='Im',`action`='index',`data`='',`icon`='comments-o',`remark`='',`status`='0',`type`='1' WHERE `id` = 162 [ RunTime:0.0031s ]
+SQL: SELECT * FROM `sp_auth_rule` WHERE `name` = 'admin/im/index' LIMIT 1   [ RunTime:0.0422s ]
+SQL: UPDATE `sp_auth_rule` SET `name`='admin/im/index',`module`='Admin',`type`='admin_url',`title`='协助' WHERE `name` = 'admin/im/index' [ RunTime:0.0026s ]
+
+[ 2016-01-25T11:09:13+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Menu&a=edit&id=162
+NOTIC: D方法实例化没找到模型类Common\Model\AuthRuleModel
+
+[ 2016-01-25T11:09:16+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000846s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001940s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.003465s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0056s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0103s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0009s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0012s ]
+
+[ 2016-01-25T11:36:45+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Imhtml&a=do_post&type=C&content=12212312&to_voip=8008937200000003
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000678s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001275s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002740s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0037s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_im_record` [ RunTime:0.0038s ]
+SQL: SELECT * FROM `sp_baoxiu_user` WHERE ( role=4 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: INSERT INTO `sp_baoxiu_im_record` (`uid`,`type`,`content`,`to_voip`,`from_voip`) VALUES ('21','0','12212312','8008937200000003',NULL) [ RunTime:0.0056s ]
+
+[ 2016-01-25T11:37:02+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Imhtml&a=do_post&type=C&content=%0A%E8%B0%81&to_voip=8008937200000003
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000572s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001190s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002298s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0030s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_im_record` [ RunTime:0.0029s ]
+SQL: SELECT * FROM `sp_baoxiu_user` WHERE ( role=4 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: INSERT INTO `sp_baoxiu_im_record` (`uid`,`type`,`content`,`to_voip`,`from_voip`) VALUES ('21','0','
+谁','8008937200000003',NULL) [ RunTime:0.0040s ]
+
+[ 2016-01-25T11:38:37+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Imhtml&a=get_contact_list
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001268s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.002469s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005238s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0060s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_im_record` [ RunTime:0.0051s ]
+SQL: SELECT * FROM `sp_baoxiu_user` WHERE ( role=4 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SELECT DISTINCT  `from_voip` FROM `sp_baoxiu_im_record` WHERE ( to_voip='' ) ORDER BY datetime desc  [ RunTime:0.0010s ]
+
+[ 2016-01-25T11:40:04+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Imhtml&a=get_contact_list
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000617s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001751s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002889s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0080s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_im_record` [ RunTime:0.0074s ]
+SQL: SELECT * FROM `sp_baoxiu_user` WHERE ( role=4 ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SELECT DISTINCT  `from_voip` FROM `sp_baoxiu_im_record` WHERE ( to_voip='' ) ORDER BY datetime desc  [ RunTime:0.0008s ]
+
+[ 2016-01-25T11:40:07+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Imhtml&a=get_msg_list
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000731s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001499s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002838s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0034s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_im_record` [ RunTime:0.0032s ]
+SQL: SELECT * FROM `sp_baoxiu_user` WHERE ( role=4 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SELECT * FROM `sp_baoxiu_im_record` WHERE ( to_voip='' and from_voip='8008937200000005' or to_voip='8008937200000005' and from_voip='' ) ORDER BY datetime desc  [ RunTime:0.0015s ]
+
+[ 2016-01-25T11:40:20+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Imhtml&a=get_msg_list
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000558s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001349s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002423s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0032s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_im_record` [ RunTime:0.0039s ]
+SQL: SELECT * FROM `sp_baoxiu_user` WHERE ( role=4 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SELECT * FROM `sp_baoxiu_im_record` WHERE ( to_voip='' and from_voip='8008937200000005' or to_voip='8008937200000005' and from_voip='' ) ORDER BY datetime desc  [ RunTime:0.0006s ]
+
+[ 2016-01-25T11:40:22+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Imhtml&a=get_msg_list
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000624s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001216s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002353s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0038s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_im_record` [ RunTime:0.0034s ]
+SQL: SELECT * FROM `sp_baoxiu_user` WHERE ( role=4 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SELECT * FROM `sp_baoxiu_im_record` WHERE ( to_voip='' and from_voip='8008937200000005' or to_voip='8008937200000005' and from_voip='' ) ORDER BY datetime desc  [ RunTime:0.0004s ]
+
+[ 2016-01-25T11:40:24+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Imhtml&a=get_msg_list
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000599s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001326s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002436s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0037s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_im_record` [ RunTime:0.0039s ]
+SQL: SELECT * FROM `sp_baoxiu_user` WHERE ( role=4 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SELECT * FROM `sp_baoxiu_im_record` WHERE ( to_voip='' and from_voip='8008937200000005' or to_voip='8008937200000005' and from_voip='' ) ORDER BY datetime desc  [ RunTime:0.0004s ]
+
+[ 2016-01-25T11:41:17+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Imhtml&a=do_post&type=C&content=12312312&to_voip=8008937200000002
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000687s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001847s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.003102s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0035s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_im_record` [ RunTime:0.0034s ]
+SQL: SELECT * FROM `sp_baoxiu_user` WHERE ( role=4 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: INSERT INTO `sp_baoxiu_im_record` (`uid`,`type`,`content`,`to_voip`,`from_voip`) VALUES ('21','0','12312312','8008937200000002',NULL) [ RunTime:0.0100s ]
+
+[ 2016-01-25T15:02:53+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=public&a=dologin
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000869s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001563s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.003334s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0174s ]
+SQL: SELECT * FROM `sp_users` WHERE `user_login` = 'admin' LIMIT 1   [ RunTime:0.0005s ]
+SQL: SHOW COLUMNS FROM `sp_role_user` [ RunTime:0.0282s ]
+SQL: SELECT `role_id` FROM sp_role_user a INNER JOIN sp_role as b on a.role_id =b.id  WHERE `user_id` = '1' AND `status` = 1  [ RunTime:0.0246s ]
+SQL: UPDATE `sp_users` SET `user_login`='admin',`user_pass`='c535018ee94621232f297a57a5a743894a0e4a801fc389af',`user_nicename`='admin',`user_email`='rockstore@163.com',`user_url`='',`avatar`=NULL,`sex`='0',`birthday`=NULL,`signature`=NULL,`last_login_ip`='0.0.0.0',`last_login_time`='2016-01-25 15:02:53',`create_time`='2015-12-29 04:44:22',`user_activation_key`='',`user_status`='1',`score`='0',`user_type`='1' WHERE `id` = '1' [ RunTime:0.0011s ]
+
+[ 2016-01-25T15:02:54+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000929s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004212s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005967s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0561s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0391s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0019s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0014s ]
+
+[ 2016-01-25T15:10:39+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=public&a=dologin
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000673s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001397s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002597s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0026s ]
+SQL: SELECT * FROM `sp_users` WHERE `user_login` = 'admin' LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `sp_role_user` [ RunTime:0.0023s ]
+SQL: SELECT `role_id` FROM sp_role_user a INNER JOIN sp_role as b on a.role_id =b.id  WHERE `user_id` = '1' AND `status` = 1  [ RunTime:0.0004s ]
+SQL: UPDATE `sp_users` SET `user_login`='admin',`user_pass`='c535018ee94621232f297a57a5a743894a0e4a801fc389af',`user_nicename`='admin',`user_email`='rockstore@163.com',`user_url`='',`avatar`=NULL,`sex`='0',`birthday`=NULL,`signature`=NULL,`last_login_ip`='0.0.0.0',`last_login_time`='2016-01-25 15:10:39',`create_time`='2015-12-29 04:44:22',`user_activation_key`='',`user_status`='1',`score`='0',`user_type`='1' WHERE `id` = '1' [ RunTime:0.0004s ]
+
+[ 2016-01-25T15:10:40+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000914s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.002565s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.004388s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0026s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0022s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0005s ]
+
+[ 2016-01-25T15:14:14+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Report&a=index
+ERR: SQLSTATE[42000]: Syntax error or access violation: 1305 FUNCTION baoxiu.date_formate does not exist
+
+[ 2016-01-25T16:15:33+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=public&a=dologin
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001059s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004180s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.006165s ]
+
+[ 2016-01-25T16:15:46+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=public&a=dologin
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000651s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001116s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002528s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0041s ]
+SQL: SELECT * FROM `sp_users` WHERE `user_login` = 'admin' LIMIT 1   [ RunTime:0.0010s ]
+SQL: SHOW COLUMNS FROM `sp_role_user` [ RunTime:0.0029s ]
+SQL: SELECT `role_id` FROM sp_role_user a INNER JOIN sp_role as b on a.role_id =b.id  WHERE `user_id` = '1' AND `status` = 1  [ RunTime:0.0004s ]
+SQL: UPDATE `sp_users` SET `user_login`='admin',`user_pass`='c535018ee94621232f297a57a5a743894a0e4a801fc389af',`user_nicename`='admin',`user_email`='rockstore@163.com',`user_url`='',`avatar`=NULL,`sex`='0',`birthday`=NULL,`signature`=NULL,`last_login_ip`='0.0.0.0',`last_login_time`='2016-01-25 16:15:46',`create_time`='2015-12-29 04:44:22',`user_activation_key`='',`user_status`='1',`score`='0',`user_type`='1' WHERE `id` = '1' [ RunTime:0.0005s ]
+
+[ 2016-01-25T16:15:47+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000731s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001561s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.003030s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0041s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0058s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0010s ]
+
+[ 2016-01-25T22:24:11+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=public&a=dologin
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000541s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001282s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002305s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0239s ]
+SQL: SELECT * FROM `sp_users` WHERE `user_login` = 'admin' LIMIT 1   [ RunTime:0.0005s ]
+SQL: SHOW COLUMNS FROM `sp_role_user` [ RunTime:0.0055s ]
+SQL: SELECT `role_id` FROM sp_role_user a INNER JOIN sp_role as b on a.role_id =b.id  WHERE `user_id` = '1' AND `status` = 1  [ RunTime:0.0033s ]
+SQL: UPDATE `sp_users` SET `user_login`='admin',`user_pass`='c535018ee94621232f297a57a5a743894a0e4a801fc389af',`user_nicename`='admin',`user_email`='rockstore@163.com',`user_url`='',`avatar`=NULL,`sex`='0',`birthday`=NULL,`signature`=NULL,`last_login_ip`='0.0.0.0',`last_login_time`='2016-01-25 22:24:11',`create_time`='2015-12-29 04:44:22',`user_activation_key`='',`user_status`='1',`score`='0',`user_type`='1' WHERE `id` = '1' [ RunTime:0.0061s ]
+
+[ 2016-01-25T22:24:12+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001311s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.003261s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005851s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0396s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0084s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0016s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0008s ]
+
+[ 2016-01-25T22:24:36+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Department&a=delete&id=2
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000668s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001656s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002918s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0040s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0006s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_department` [ RunTime:0.0026s ]
+SQL: DELETE FROM `sp_baoxiu_department` WHERE ( id=2 ) [ RunTime:0.0052s ]
+
+[ 2016-01-25T22:24:44+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Department&a=add_post
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001011s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.003764s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.006164s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0052s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0010s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_department` [ RunTime:0.0040s ]
+SQL: SELECT * FROM `sp_baoxiu_department` WHERE `department` = '人事部' LIMIT 1   [ RunTime:0.0004s ]
+SQL: INSERT INTO `sp_baoxiu_department` (`department`) VALUES ('人事部') [ RunTime:0.0304s ]
+
+[ 2016-01-25T22:24:55+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Department&a=add_post
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001468s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.019895s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.026496s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0041s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_department` [ RunTime:0.0078s ]
+SQL: SELECT * FROM `sp_baoxiu_department` WHERE `department` = '人力资源' LIMIT 1   [ RunTime:0.0005s ]
+SQL: INSERT INTO `sp_baoxiu_department` (`department`) VALUES ('人力资源') [ RunTime:0.0040s ]
+
+[ 2016-01-25T22:25:00+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Department&a=add_post
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000744s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001670s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.003156s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0048s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_department` [ RunTime:0.0049s ]
+SQL: SELECT * FROM `sp_baoxiu_department` WHERE `department` = '财务部' LIMIT 1   [ RunTime:0.0004s ]
+SQL: INSERT INTO `sp_baoxiu_department` (`department`) VALUES ('财务部') [ RunTime:0.0066s ]
+
+[ 2016-01-25T23:58:40+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Buser&a=edit_post
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.004689s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001584s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.007916s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0082s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0046s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_duty_department` [ RunTime:0.0064s ]
+SQL: SELECT * FROM `sp_baoxiu_duty_department` WHERE ( department='3' and uid!=11 ) LIMIT 1   [ RunTime:0.0011s ]
+SQL: SELECT * FROM `sp_baoxiu_user` WHERE ( username='pudge01' and telephone='18771009073' and role=2 and uid!=11 ) LIMIT 1   [ RunTime:0.0014s ]
+SQL: UPDATE `sp_baoxiu_user` SET `username`='pudge01',`telephone`='18771009073',`role`='2' WHERE ( uid=11 ) [ RunTime:0.0063s ]
+SQL: DELETE FROM `sp_baoxiu_duty_department` WHERE `uid` = '11' [ RunTime:0.0052s ]
+SQL: INSERT INTO `sp_baoxiu_duty_department` (`department`,`uid`,`time`) VALUES ('3','11','1453737520') [ RunTime:0.0040s ]
+

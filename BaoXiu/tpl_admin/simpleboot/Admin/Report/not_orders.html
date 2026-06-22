@@ -1,0 +1,84 @@
+<admintpl file="header" />
+</head>
+<body class="J_scroll_fixed">
+	<div class="wrap J_check_wrap">
+		<ul class="nav nav-tabs">
+			<li class=""><a href="{:U('Report/index')}">报修数据</a></li>
+			<li class="active"><a href="{:U('Report/not_orders')}">未接单</a></li>
+			<li class=""><a href="{:U('Report/have_orders')}">已接单</a></li>
+			<li class=""><a href="{:U('Report/finished_orders')}">已完成</a></li>
+		</ul>
+		<form class="well form-search" method="post" action="{:U('Report/index')}">
+			<div class="search_type cc mb10">
+				<div class="mb10">
+					<span class="mr20">
+						时间：
+						<input type="text" name="start_time" class="J_date" value="{$formget.start_time|default=''}" style="width: 100px;" autocomplete="off">-
+						<input type="text" class="J_date" name="end_time" value="{$formget.end_time}" style="width: 100px;" autocomplete="off"> &nbsp; &nbsp;
+						用户名： 
+						<input type="text" name="username" style="width: 120px;" value="{$formget.username}" placeholder="请输入用户名...">
+						设备名称： 
+						<select name="device_id">
+							<php>$select_first=(0==$formget['device_id'])?"selected = 'selected'":"";</php>
+							<option value="0" {$select_first}>请选择设备</option>
+							<foreach name="device_list" item="vo">
+								<php>$select=($vo['id']==$formget['device_id'])?"selected = 'selected'":"";</php>
+								<option value="{$vo.id}" {$select}>{$vo.device_name}</option>
+							</foreach>
+						</select>
+						联系电话：
+						<input type="text" name="telephone" style="width: 120px;" value="{$formget.telephone}" placeholder="请输入联系电话...">
+						<input type="submit" class="btn btn-primary" value="搜索" />
+					</span>
+				</div>
+			</div>
+		</form>
+		<php>
+			$repair_state_info=array('0'=>'未接单','1'=>'已接单','2'=>'已完成');
+			$repair_method_info=array('0'=>'调试','1'=>'换件');
+		</php>
+		<table class="table table-hover table-bordered">
+			<thead>
+				<tr>
+					<th width="50">ID</th>
+					<th>用户名</th>
+					<th>所在部门</th>
+					<th>问题描述</th>
+					<th>故障设备</th>
+					<th>附件</th>
+					<th>报修时间</th>
+					<th>维修状态</th>
+					<th>维修方式</th>
+					<th>联系电话</th>
+					<th width="120">管理操作</th>
+				</tr>
+			</thead>
+			<tbody>
+				<foreach name="lists" item="vo">
+				<tr>
+					<td>{$vo.id}</td>
+					<td>{$vo.username}</td>
+					<td>{$vo.department}</td>
+					<td>{$vo.desc}</td>
+					<td>{$vo.device}</td>
+					<td>
+						<if condition="$vo.imgs eq 0">
+							<font color="#cccccc">查看详情</font>
+							<else />
+							<a href="javascript:open_iframe_dialog('{:U('Report/detail',array('id'=>$vo['id']))}','附件详情')">查看详情</a>
+						</if>
+					</td>
+					<td>{$vo.time}</td>
+					<td>{$repair_state_info[$vo['repair_status']]}</td>
+					<td>{$repair_method_info[$vo['repair_method']]}</td>
+					<td>{$vo.telephone}</td>
+					<td><a href="javascript:open_iframe_dialog('{:U('Report/push',array('rid'=>$vo['id']))}','推送订单')">推送</a></td>
+				</tr>
+				</foreach>
+			</tbody>
+		</table>
+		<div class="pagination">{$page}<a href="{:U('Report/download',array('type'=>'0','username'=>$formget['username'],'start_time'=>$formget['start_time'],'end_time'=>$formget['end_time'],'device_id'=>$formget['device_id'],'telephone'=>$formget['telephone']))}">导出数据</a></div>
+	</div>
+	<script src="__ROOT__/statics/js/common.js"></script>
+</body>
+</html>

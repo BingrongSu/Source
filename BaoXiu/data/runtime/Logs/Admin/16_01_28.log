@@ -1,0 +1,188 @@
+[ 2016-01-28T10:56:28+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=public&a=dologin
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000586s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001477s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002661s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user_log` [ RunTime:0.0320s ]
+NOTIC: [8] Undefined index: HTTP_VIA E:\xampp\htdocs\BaoXiu\application\Admin\Controller\PublicController.class.php 第 37 行.
+SQL: SELECT * FROM `sp_baoxiu_user_log` WHERE ( ip='::1' )  [ RunTime:0.0020s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0114s ]
+SQL: SELECT * FROM `sp_users` WHERE `user_login` = 'admin' LIMIT 1   [ RunTime:0.0011s ]
+SQL: SHOW COLUMNS FROM `sp_role_user` [ RunTime:0.0267s ]
+SQL: SELECT `role_id` FROM sp_role_user a INNER JOIN sp_role as b on a.role_id =b.id  WHERE `user_id` = '1' AND `status` = 1  [ RunTime:0.0250s ]
+SQL: UPDATE `sp_users` SET `user_login`='admin',`user_pass`='c535018ee94621232f297a57a5a743894a0e4a801fc389af',`user_nicename`='admin',`user_email`='rockstore@163.com',`user_url`='',`avatar`=NULL,`sex`='0',`birthday`=NULL,`signature`=NULL,`last_login_ip`='0.0.0.0',`last_login_time`='2016-01-28 10:56:28',`create_time`='2015-12-29 04:44:22',`user_activation_key`='',`user_status`='1',`score`='0',`user_type`='1' WHERE `id` = '1' [ RunTime:0.0048s ]
+
+[ 2016-01-28T10:56:29+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Main&a=repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000992s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001580s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.007871s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0485s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0240s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0022s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0007s ]
+
+[ 2016-01-28T10:57:07+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Buser&a=add_post
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000634s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001383s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002552s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0032s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0032s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_duty_department` [ RunTime:0.0036s ]
+SQL: SELECT * FROM `sp_baoxiu_duty_department` WHERE `department` = 5 LIMIT 1   [ RunTime:0.0003s ]
+SQL: SELECT * FROM `sp_baoxiu_user` WHERE `username` = 'supy' AND `telephone` = '15972949081' AND `role` = 2 LIMIT 1   [ RunTime:0.0004s ]
+SQL: INSERT INTO `sp_baoxiu_user` (`username`,`password`,`telephone`,`role`) VALUES ('supy','e10adc3949ba59abbe56e057f20f883e','15972949081','2') [ RunTime:0.0128s ]
+SQL: INSERT INTO `sp_baoxiu_duty_department` (`department`,`uid`,`time`) VALUES ('5','25','1453949827') [ RunTime:0.0031s ]
+NOTIC: [8] Undefined variable: set E:\xampp\htdocs\BaoXiu\simplewind\Core\Library\Think\Db\Driver.class.php 第 376 行.
+NOTIC: [2] implode(): Invalid arguments passed E:\xampp\htdocs\BaoXiu\simplewind\Core\Library\Think\Db\Driver.class.php 第 376 行.
+ERR: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE `uid` = 25' at line 1
+
+[ 2016-01-28T10:59:03+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Buser&a=add_post
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000578s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001269s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002354s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0036s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0030s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_duty_department` [ RunTime:0.0046s ]
+
+[ 2016-01-28T10:59:09+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Buser&a=add_post
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000848s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001614s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.003190s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0037s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0036s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_duty_department` [ RunTime:0.0028s ]
+SQL: SELECT * FROM `sp_baoxiu_duty_department` WHERE `department` = 5 LIMIT 1   [ RunTime:0.0004s ]
+SQL: SELECT * FROM `sp_baoxiu_user` WHERE `username` = '132' AND `telephone` = '123' AND `role` = 2 LIMIT 1   [ RunTime:0.0003s ]
+
+[ 2016-01-28T11:02:10+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Buser&a=add_post
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000790s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001454s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002782s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0032s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0006s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0047s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_duty_department` [ RunTime:0.0033s ]
+SQL: SELECT * FROM `sp_baoxiu_duty_department` WHERE `department` = 4 LIMIT 1   [ RunTime:0.0006s ]
+SQL: SELECT * FROM `sp_baoxiu_user` WHERE `username` = '123' AND `telephone` = '15972949081' AND `role` = 2 LIMIT 1   [ RunTime:0.0006s ]
+SQL: INSERT INTO `sp_baoxiu_user` (`username`,`password`,`telephone`,`role`) VALUES ('123','e10adc3949ba59abbe56e057f20f883e','15972949081','2') [ RunTime:0.0045s ]
+SQL: INSERT INTO `sp_baoxiu_duty_department` (`department`,`uid`,`time`) VALUES ('4','26','1453950130') [ RunTime:0.0035s ]
+NOTIC: [8] Undefined variable: set E:\xampp\htdocs\BaoXiu\simplewind\Core\Library\Think\Db\Driver.class.php 第 376 行.
+NOTIC: [2] implode(): Invalid arguments passed E:\xampp\htdocs\BaoXiu\simplewind\Core\Library\Think\Db\Driver.class.php 第 376 行.
+ERR: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE `uid` = 26' at line 1
+
+[ 2016-01-28T11:03:08+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Buser&a=add_post
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000708s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001483s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002725s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0039s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0031s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_duty_department` [ RunTime:0.0030s ]
+SQL: SELECT * FROM `sp_baoxiu_duty_department` WHERE `department` = 3 LIMIT 1   [ RunTime:0.0006s ]
+SQL: SELECT * FROM `sp_baoxiu_user` WHERE `username` = '12123' AND `telephone` = '15972949081' AND `role` = 2 LIMIT 1   [ RunTime:0.0005s ]
+
+[ 2016-01-28T11:03:12+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Buser&a=add_post
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000595s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001249s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002358s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0042s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0031s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_duty_department` [ RunTime:0.0031s ]
+SQL: SELECT * FROM `sp_baoxiu_duty_department` WHERE `department` = 5 LIMIT 1   [ RunTime:0.0003s ]
+SQL: SELECT * FROM `sp_baoxiu_user` WHERE `username` = '12123' AND `telephone` = '15972949081' AND `role` = 2 LIMIT 1   [ RunTime:0.0003s ]
+
+[ 2016-01-28T11:03:14+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Buser&a=add_post
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000633s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001351s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002597s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0032s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0045s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_duty_department` [ RunTime:0.0030s ]
+SQL: SELECT * FROM `sp_baoxiu_duty_department` WHERE `department` = 4 LIMIT 1   [ RunTime:0.0003s ]
+SQL: SELECT * FROM `sp_baoxiu_user` WHERE `username` = '12123' AND `telephone` = '15972949081' AND `role` = 2 LIMIT 1   [ RunTime:0.0003s ]
+
+[ 2016-01-28T11:03:22+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Buser&a=edit_post
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001022s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001389s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002945s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0038s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0033s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_duty_department` [ RunTime:0.0030s ]
+
+[ 2016-01-28T11:03:29+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Buser&a=delete&uid=26
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.003437s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001487s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005873s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0052s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0006s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0043s ]
+SQL: DELETE FROM `sp_baoxiu_user` WHERE ( uid=26 ) [ RunTime:0.0420s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_duty_department` [ RunTime:0.0034s ]
+SQL: DELETE FROM `sp_baoxiu_duty_department` WHERE `uid` = 26 [ RunTime:0.0178s ]
+
+[ 2016-01-28T11:03:31+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Buser&a=delete&uid=25
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000719s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001148s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.003928s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0054s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0031s ]
+SQL: DELETE FROM `sp_baoxiu_user` WHERE ( uid=25 ) [ RunTime:0.0101s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_duty_department` [ RunTime:0.0039s ]
+SQL: DELETE FROM `sp_baoxiu_duty_department` WHERE `uid` = 25 [ RunTime:0.0044s ]
+
+[ 2016-01-28T11:03:49+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Buser&a=add_post
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000765s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001481s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002799s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0055s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0006s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_user` [ RunTime:0.0034s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_duty_department` [ RunTime:0.0032s ]
+SQL: SELECT * FROM `sp_baoxiu_duty_department` WHERE `department` = 5 LIMIT 1   [ RunTime:0.0003s ]
+SQL: SELECT * FROM `sp_baoxiu_user` WHERE `username` = 'supy' AND `telephone` = '15972949081' AND `role` = 2 LIMIT 1   [ RunTime:0.0007s ]
+SQL: INSERT INTO `sp_baoxiu_user` (`username`,`password`,`telephone`,`role`) VALUES ('supy','e10adc3949ba59abbe56e057f20f883e','15972949081','2') [ RunTime:0.0234s ]
+SQL: INSERT INTO `sp_baoxiu_duty_department` (`department`,`uid`,`time`) VALUES ('5','27','1453950229') [ RunTime:0.0031s ]
+
+[ 2016-01-28T11:05:15+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Goods&a=add_post
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000692s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001437s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002661s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0031s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_specific_devices` [ RunTime:0.0030s ]
+SQL: SELECT * FROM `sp_baoxiu_specific_devices` WHERE ( specific_device='1231' ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: INSERT INTO `sp_baoxiu_specific_devices` (`specific_device`,`code`,`price`,`net_price`,`tax`,`tax_rate`,`unit`) VALUES ('1231','123','123','123','123','123','12') [ RunTime:0.0167s ]
+
+[ 2016-01-28T11:05:19+08:00 ] ::1 /BaoXiu/index.php?g=Admin&m=Goods&a=delete&id=12
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000527s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.000961s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002052s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0073s ]
+SQL: SELECT * FROM `sp_users` WHERE ( id=1 ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_specific_devices` [ RunTime:0.0036s ]
+SQL: DELETE FROM `sp_baoxiu_specific_devices` WHERE ( id=12 ) [ RunTime:0.0246s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_duty_department` [ RunTime:0.0034s ]
+NOTIC: [8] Undefined variable: uid E:\xampp\htdocs\BaoXiu\application\Admin\Controller\GoodsController.class.php 第 83 行.
+SQL: DELETE FROM `sp_baoxiu_duty_department` WHERE `uid` = null [ RunTime:0.0003s ]
+

@@ -1,0 +1,7 @@
+[ 2016-01-01T16:14:27+08:00 ] ::1 /BaoXiu/user/index/is_login
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000585s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.000739s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.001784s ]
+NOTIC: [8] Undefined index: url E:\www\BaoXiu\application\Common\Controller\AppframeController.class.php 第 45 行.
+

@@ -1,0 +1,140 @@
+[ 2016-01-15T19:27:24+08:00 ] ::1 /baoxiu/Admin/public/dologin
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000610s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001206s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002289s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.1027s ]
+SQL: SELECT * FROM `sp_users` WHERE `user_login` = 'admin' LIMIT 1   [ RunTime:0.1231s ]
+SQL: SHOW COLUMNS FROM `sp_role_user` [ RunTime:0.0476s ]
+SQL: SELECT `role_id` FROM sp_role_user a INNER JOIN sp_role as b on a.role_id =b.id  WHERE `user_id` = '1' AND `status` = 1  [ RunTime:0.0616s ]
+SQL: UPDATE `sp_users` SET `user_login`='admin',`user_pass`='c535018ee946e10adc3949ba59abbe56e057f20f883e89af',`user_nicename`='admin',`user_email`='rockstore@163.com',`user_url`='',`avatar`=NULL,`sex`='0',`birthday`=NULL,`signature`=NULL,`last_login_ip`='0.0.0.0',`last_login_time`='2016-01-15 19:27:24',`create_time`='2015-12-29 04:44:22',`user_activation_key`='',`user_status`='1',`score`='0',`user_type`='1' WHERE `id` = '1' [ RunTime:0.0134s ]
+
+[ 2016-01-15T22:24:10+08:00 ] ::1 /baoxiu/Admin/public/dologin
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000473s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001007s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.001922s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0575s ]
+SQL: SELECT * FROM `sp_users` WHERE `user_login` = 'admin' LIMIT 1   [ RunTime:0.0278s ]
+
+[ 2016-01-15T22:24:18+08:00 ] ::1 /baoxiu/Admin/public/dologin
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000661s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001066s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002344s ]
+SQL: SHOW COLUMNS FROM `sp_users` [ RunTime:0.0045s ]
+SQL: SELECT * FROM `sp_users` WHERE `user_login` = 'admin' LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `sp_role_user` [ RunTime:0.0052s ]
+SQL: SELECT `role_id` FROM sp_role_user a INNER JOIN sp_role as b on a.role_id =b.id  WHERE `user_id` = '1' AND `status` = 1  [ RunTime:0.0702s ]
+SQL: UPDATE `sp_users` SET `user_login`='admin',`user_pass`='c535018ee946e10adc3949ba59abbe56e057f20f883e89af',`user_nicename`='admin',`user_email`='rockstore@163.com',`user_url`='',`avatar`=NULL,`sex`='0',`birthday`=NULL,`signature`=NULL,`last_login_ip`='0.0.0.0',`last_login_time`='2016-01-15 22:24:18',`create_time`='2015-12-29 04:44:22',`user_activation_key`='',`user_status`='1',`score`='0',`user_type`='1' WHERE `id` = '1' [ RunTime:0.0443s ]
+
+[ 2016-01-15T23:48:38+08:00 ] ::1 /baoxiu/Admin/Main/repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000701s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001387s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002641s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0044s ]
+ERR: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'baoxiu.sp_baoxiu_replace_device' doesn't exist
+
+[ 2016-01-15T23:49:06+08:00 ] ::1 /baoxiu/Admin/Main/repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000571s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001496s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002605s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0051s ]
+ERR: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'baoxiu.sp_baoxiu_replace_device' doesn't exist
+
+[ 2016-01-15T23:49:15+08:00 ] ::1 /baoxiu/Admin/Main/repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000990s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.005157s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.007083s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0055s ]
+ERR: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'baoxiu.sp_baoxiu_replace_device' doesn't exist
+
+[ 2016-01-15T23:49:29+08:00 ] ::1 /baoxiu/Admin/Main/repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000557s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001178s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002229s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0038s ]
+ERR: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'baoxiu.sp_baoxiu_replace_device' doesn't exist
+
+[ 2016-01-15T23:50:05+08:00 ] ::1 /baoxiu/Admin/Main/repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000567s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001200s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002319s ]
+
+[ 2016-01-15T23:53:01+08:00 ] ::1 /baoxiu/Admin/Main/repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001092s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001888s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.003598s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0051s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0052s ]
+
+[ 2016-01-15T23:53:05+08:00 ] ::1 /baoxiu/Admin/Main/repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001057s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001567s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.003359s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0045s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0040s ]
+
+[ 2016-01-15T23:53:16+08:00 ] ::1 /baoxiu/Admin/Main/repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000723s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001444s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002757s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0041s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0035s ]
+
+[ 2016-01-15T23:53:23+08:00 ] ::1 /baoxiu/Admin/Main/repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000592s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001607s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002777s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0048s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0038s ]
+
+[ 2016-01-15T23:55:00+08:00 ] ::1 /baoxiu/Admin/Main/repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000904s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001961s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.003586s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0047s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0031s ]
+
+[ 2016-01-15T23:55:19+08:00 ] ::1 /baoxiu/Admin/Main/repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000669s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001683s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.003023s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0054s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0059s ]
+
+[ 2016-01-15T23:55:48+08:00 ] ::1 /baoxiu/Admin/Main/repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000546s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001194s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002270s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0038s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0036s ]
+
+[ 2016-01-15T23:55:52+08:00 ] ::1 /baoxiu/Admin/Main/repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000750s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001802s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.003140s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0051s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0038s ]
+
+[ 2016-01-15T23:55:58+08:00 ] ::1 /baoxiu/Admin/Main/repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000632s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.001286s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.002415s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.0047s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0041s ]
+

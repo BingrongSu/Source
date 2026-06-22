@@ -1,0 +1,39 @@
+<admintpl file="header" />
+</head>
+<body class="J_scroll_fixed">
+	<div class="wrap jj">
+		<div class="common-form">
+			<fieldset>
+				<div class="control-group">
+					<label class="control-label">图片:</label>
+					<div class="controls">
+						<if condition="$data.img_num eq 1">
+							<foreach name="img_list" item="vo">
+								<img src="{$vo['img']}">
+							</foreach>
+						<else />
+							<label>没有相关图片。。。</label>
+						</if>
+					</div>
+				</div>
+				<div class="control-group">
+					<label class="control-label">视屏资料:</label>
+					<div class="controls">
+						<if condition="$data.video_num eq 1">
+							<object align=middle classid="CLSID:22d6f312-b0f6-11d0-94ab-0080c74c7e95" class=OBJECT id='MediaPlayer' width='350' height='350'> 
+								<param name=ShowStatusBar value=0>  
+								 <param name=Filename value="{$data.video}">  
+								    <embed type=application/x-oleobject codebase="http://activex.microsoft.com/activex/controls/mplayer/en/nsmp2inf.cab#Version=5,1,52,701" >  
+								   </embed>  
+							</object>  
+						<else />
+							<label>没有相关视屏资料。。。</label>
+						</if>
+					</div>
+				</div>
+			</fieldset>
+		</div>
+	</div>
+	<script src="__ROOT__/statics/js/common.js"></script>
+</body>
+</html>

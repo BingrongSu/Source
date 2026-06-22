@@ -1,0 +1,13 @@
+[ 2016-01-17T17:38:24+08:00 ] ::1 /baoxiu/Admin/Console/reg_treade
+ERR: 无法加载控制器:Console
+
+[ 2016-01-17T22:54:48+08:00 ] ::1 /baoxiu/Admin/Main/repare_info
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.002309s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.003128s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.006929s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_report` [ RunTime:0.1487s ]
+SQL: SHOW COLUMNS FROM `sp_baoxiu_replace_devices` [ RunTime:0.0280s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `sp_baoxiu_report` WHERE ( repair_method=0 and engineer_over=1 ) LIMIT 1   [ RunTime:0.0023s ]
+SQL: SELECT * FROM `sp_baoxiu_report` WHERE ( repair_method=1 and engineer_over=1 )  [ RunTime:0.0010s ]
+

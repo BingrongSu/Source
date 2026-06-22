@@ -1,0 +1,45 @@
+<admintpl file="header" />
+<style type="text/css">
+.table td,.table th{text-align: center;vertical-align: middle;font-size: 16px;}
+</style>
+</head>
+<body class="J_scroll_fixed">
+	<div class="wrap J_check_wrap">
+		<ul class="nav nav-tabs">
+			<li class="active"><a href="{:U('Count/index')}">统计信息</a></li>
+		</ul>
+		<table class="table table-hover table-bordered">
+			<thead>
+				<tr>
+					<th>年</th>
+					<th>季度</th>
+					<th>月</th>
+				</tr>
+			</thead>
+			<tbody>
+				<foreach name="data" item="vo">
+				<tr>
+					<td>{$vo.year}</td>
+					<td>
+						<php>$quarter=1;</php>
+						<foreach name="vo.quarter" item="vo_quarter">
+							{$quarter}季度：{$vo_quarter}(元)</br>
+							<php>$quarter++;</php>
+						</foreach>
+					</td>
+					<td>
+						<php>$month=1;</php>
+						<foreach name="vo.month" item="vo_month">
+							{$month}月份：{$vo_month}(元)</br>
+							<php>$month++;</php>
+						</foreach>
+					</td>
+				</tr>
+				</foreach>
+			</tbody>
+		</table>
+		<div class="pagination">{$page}</div>
+	</div>
+	<script src="__ROOT__/statics/js/common.js"></script>
+</body>
+</html>

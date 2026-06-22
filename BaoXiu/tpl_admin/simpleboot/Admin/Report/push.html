@@ -1,0 +1,67 @@
+<admintpl file="header" />
+<style type="text/css">
+label{font-size: 20px;font-weight: 800;}
+</style>
+</head>
+<body class="J_scroll_fixed">
+	<div class="wrap J_check_wrap">
+		<php>
+			$repair_state_info=array('0'=>'未接单','1'=>'已接单','2'=>'已完成');
+			$repair_method_info=array('0'=>'调试','1'=>'换件');
+		</php>
+		<label>订单详情:</label>
+		<table class="table table-hover table-bordered">
+			<thead>
+				<tr>
+					<th width="50">ID</th>
+					<th>用户名</th>
+					<th>所在部门</th>
+					<th>问题描述</th>
+					<th>故障设备</th>
+					<!-- <th>附件</th> -->
+					<th>报修时间</th>
+					<th>联系电话</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>{$order.id}</td>
+					<td>{$order.username}</td>
+					<td>{$order.department}</td>
+					<td>{$order.desc}</td>
+					<td>{$order.device}</td>
+					<!-- <td>{$order.imgs}</td> -->
+					<td>{$order.time}</td>
+					<td>{$order.telephone}</td>
+				</tr>
+			</tbody>
+		</table>
+		<label>工程师列表：</label>
+		<form method="post" class="form-horizontal J_ajaxForms" action="{:U('Report/do_push')}">
+			<table class="table table-hover table-bordered">
+					<thead>
+						<tr>
+							<th width="50">ID</th>
+							<th>用户名</th>
+							<th>管理部门</th>
+							<th>联系电话</th>
+						</tr>
+					</thead>
+					<tbody>
+						<foreach name="users" item="vo">
+							<tr>
+								<td><input type="radio" name="uid" value="{$vo.uid}"></td>
+								<td>{$vo.username}</td>
+								<td>{$vo.department}</td>
+								<td>{$vo.telephone}</td>
+							</tr>
+						</foreach>
+					</tbody>
+				</table>
+				<input type="hidden" name="rid" value="{$rid}">
+				<button type="submit" class="btn btn-primary btn_submit J_ajax_submit_btn">确定推送</button>
+		</form>
+	</div>
+	<script src="__ROOT__/statics/js/common.js"></script>
+</body>
+</html>
