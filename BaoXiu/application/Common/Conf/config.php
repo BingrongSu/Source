@@ -9,6 +9,26 @@ if(file_exists("data/conf/config.php")){
 }else{
     $runtime_config=array();
 }
+
+// 简单的移动端检测：如果是移动设备则默认使用 mobile 模板（最小改动，便于手机访问）
+function sp_is_mobile_useragent(){
+    if(empty($_SERVER['HTTP_USER_AGENT'])) return false;
+    $ua = strtolower($_SERVER['HTTP_USER_AGENT']);
+    $mobile_agents = array('mobile','android','iphone','ipod','ipad','phone','opera mobi','opera mini','windows phone','symbian','blackberry');
+    foreach($mobile_agents as $agent){
+        if(strpos($ua, $agent)!==false){
+            return true;
+        }
+    }
+    // 额外判断常见的移动头
+    if(!empty($_SERVER['HTTP_X_WAP_PROFILE']) || !empty($_SERVER['HTTP_PROFILE'])){
+        return true;
+    }
+    return false;
+}
+
+$mobile_theme = sp_is_mobile_useragent() ? 'simplebootx_mobile' : 'simplebootx';
+
 $configs= array(
 		"LOAD_EXT_FILE"=>"extend",
 		'UPLOADPATH' => 'data/upload/',
@@ -20,7 +40,7 @@ $configs= array(
 		'TAGLIB_BUILD_IN' => THINKCMF_CORE_TAGLIBS,
 		//'APP_GROUP_LIST'        => 'Admin,Portal,Asset,Api,Member,Wx,Toptic,Strap',      // 项目分组设定,多个组之间用逗号分隔,例如'Home,Admin'
 		'MODULE_ALLOW_LIST'  => array('Admin','Portal','Asset','Api','User','Wx','Comment','Qiushi','Tpl','Topic','Install','Bug','Better','Pay'),
- 		'TMPL_DETECT_THEME'     => false,       // 自动侦测模板主题
+ 		'TMPL_DETECT_THEME'     => false,       // 自动侦测模板主题（本处改为 false，使用自定义检测逻辑）
  		'TMPL_TEMPLATE_SUFFIX'  => '.html',     // 默认模板文件后缀
 		'DEFAULT_MODULE'        =>  'Portal',  // 默认模块
 		'DEFAULT_CONTROLLER'    =>  'Index', // 默认控制器名称
@@ -34,13 +54,13 @@ $configs= array(
 		
 		'VAR_MODULE'            =>  'g',     // 默认模块获取变量
 		'VAR_CONTROLLER'        =>  'm',    // 默认控制器获取变量
-		'VAR_ACTION'            =>  'a',    // 默认操作获取变量
+		'VAR_ACTION'            =>  'a',    // 默认操作名称
 		
 		'APP_USE_NAMESPACE'     =>   true, // 关闭应用的命名空间定义
 		'APP_AUTOLOAD_LAYER'    =>  'Controller,Model', // 模块自动加载的类库后缀
 		
-		'SP_TMPL_PATH'     		=> 'tpl/',       // 前台模板文件根目录
-		'SP_DEFAULT_THEME'		=> 'simplebootx',       // 前台模板文件
+		'SP_TMPL_PATH'      		=> 'tpl/',       // 前台模板文件根目录
+		'SP_DEFAULT_THEME'		=> $mobile_theme,       // 前台模板文件（动态选择 mobile 或 pc）
 		'SP_TMPL_ACTION_ERROR' 	=> 'error', // 默认错误跳转对应的模板文件,注：相对于前台模板路径
 		'SP_TMPL_ACTION_SUCCESS' 	=> 'success', // 默认成功跳转对应的模板文件,注：相对于前台模板路径
 		'SP_ADMIN_STYLE'		=> 'flat',
@@ -67,7 +87,7 @@ $configs= array(
  		'URL_PATHINFO_DEPR'     => '/',	// PATHINFO模式下，各参数之间的分割符号
  		'URL_HTML_SUFFIX'       => '',  // URL伪静态后缀设置
 
-		'VAR_PAGE'				=>"p",
+		'VAR_PAGE'			=>"p",
 		
 		'URL_ROUTER_ON'			=> true,
 		
